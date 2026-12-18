@@ -12,6 +12,6 @@ export default defineConfig({
     seed: 'node --import dotenv/config prisma/seed.mjs',
   },
   datasource: {
-    url: databaseUrl,
+    url: env("POSTGRES_URL_NON_POOLING"),
   },
 })
